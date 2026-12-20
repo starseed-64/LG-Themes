@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LG Themes">
+  <rect width="128" height="128" rx="28" fill="#0d0f14"/>
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="none" stroke="#1d212b" stroke-width="2"/>
+  <g>
+    <path d="M64 24C40 24 22 42 22 64C22 86 40 104 62 104C69 104 72 99.5 72 95C72 91.5 70 89 68.5 87C67 85 66 83 66 80.5C66 75.5 70 72 75 72H84C96 72 106 62 106 50C106 35 87 24 64 24Z" fill="none" stroke="#f4f5f7" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="44" cy="63" r="6.5" fill="#f4f5f7"/>
+    <circle cx="51" cy="45" r="6.5" fill="#f4f5f7"/>
+    <circle cx="70" cy="38" r="6.5" fill="#f4f5f7"/>
+    <circle cx="89" cy="51" r="8" fill="#e11d48"/>
+  </g>
+</svg>
