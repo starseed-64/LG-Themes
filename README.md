@@ -5,7 +5,7 @@
 <br>
 
 <p align="center">
-  <strong>Home bar themes for rooted LG webOS TVs.<br>New colours and completely new layouts, installed with one click through <a href="https://github.com/starseed-64/LG-Injector">LG Injector</a>.</strong>
+  <strong>Home Screen Themes for rooted LG webOS TVs.<br>New colours and completely new layouts, installed with one click through <a href="https://github.com/starseed-64/LG-Injector">LG Injector</a>.</strong>
 </p>
 
 <br>
