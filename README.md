@@ -28,17 +28,26 @@
 
 <br>
 
-## The themes
+## UI Themes
 
 All screenshots are real captures from the TV, with all three options turned on: app names, preview row and recent apps slot hidden.
 
-| | Theme | What it changes |
-| --- | --- | --- |
-| <img src="screenshots/glass-dock-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **Glass Dock**<br><sub>Layout + colours</sub> | A floating, rounded glass dock instead of the slanted bar. Rounded icons with room to breathe, the focused icon grows with its name underneath. |
-| <img src="screenshots/side-rail-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **Side Rail**<br><sub>Layout + colours</sub> | A Netflix-style vertical menu. Your apps move into a slim rail on the left, the focused app grows and shows its name. **Up / Down** move through the rail. |
-| <img src="screenshots/neon-city-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **Neon City**<br><sub>Colours</sub> | Keeps LG's slanted bar, repainted for a cyberpunk night: violet-black tiles, a hot-pink focused tile, and pink and cyan neon lines. |
-| <img src="screenshots/oled-noir-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **OLED Noir**<br><sub>Colours</sub> | True black for OLED panels. Icons float on switched-off pixels, the focused tile lifts as a dark grey card, focus borders are white. |
-| <img src="screenshots/stock-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **LG Stock**<br><sub>Built in</sub> | The original look. Always one click away with **Restore stock Home**. |
+<table>
+<tr>
+<td align="center" width="50%"><b>Glass Dock</b><br><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/glass-dock-hideAppNames+hideSubmenu+hideRecent.jpg" alt="Glass Dock" width="430"></td>
+<td align="center" width="50%"><b>Side Rail</b><br><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/side-rail-hideAppNames+hideSubmenu+hideRecent.jpg" alt="Side Rail" width="430"></td>
+</tr>
+<tr>
+<td align="center" width="50%"><b>Neon City</b><br><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/neon-city-hideAppNames+hideSubmenu+hideRecent.jpg" alt="Neon City" width="430"></td>
+<td align="center" width="50%"><b>OLED Noir</b><br><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/oled-noir-hideAppNames+hideSubmenu+hideRecent.jpg" alt="OLED Noir" width="430"></td>
+</tr>
+</table>
+
+- **Glass Dock** (layout + colours): a floating, rounded glass dock instead of the slanted bar.
+- **Side Rail** (layout + colours): a Netflix-style vertical menu on the left. **Up / Down** move through the rail.
+- **Neon City** (colours): LG's slanted bar in cyberpunk colours, violet-black with hot-pink and cyan neon.
+- **OLED Noir** (colours): true black for OLED panels, with a dark grey focused tile and white focus borders.
+- **LG Stock** (built in): the original look, always one click away with **Restore stock Home**.
 
 <br>
 
@@ -58,7 +67,7 @@ LG Injector shows the matching screenshot as you flip the switches, so you see t
 
 <br>
 
-## Install a theme, step by step
+## Install a Theme, Step by Step
 
 1. **Set up LG Injector.** Follow the [LG Injector Quick Start](https://github.com/starseed-64/LG-Injector#quick-start). You need **LG Injector 1.2.0 or newer** for the options and previews.
 2. **Download themes.** Open [**Releases**](https://github.com/starseed-64/LG-Themes/releases/latest) and download **`LG-Themes-vX.Y.Z.zip`** (all themes) or a single theme like **`LG-Theme-glass-dock-vX.Y.Z.zip`**. Do not unzip it.
@@ -103,7 +112,7 @@ Tested something? Please [open an issue](https://github.com/starseed-64/LG-Theme
 
 <br>
 
-## For theme authors
+## For Theme Authors
 
 Themes are small JSON files with find-and-replace patches for LG's Home launcher (`/usr/palm/applications/com.webos.app.home/qml`). They are generated from [`src/themes.mjs`](src/themes.mjs) using the building blocks in [`src/recipes.mjs`](src/recipes.mjs).
 

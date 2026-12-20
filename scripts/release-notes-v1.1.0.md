@@ -1,6 +1,6 @@
 ## LG Themes v1.1.0
 
-Four Home bar themes for rooted LG webOS TVs, installed with **[LG Injector](https://github.com/starseed-64/LG-Injector) 1.2.0 or newer**.
+Four UI Themes for rooted LG webOS TVs, installed with **[LG Injector](https://github.com/starseed-64/LG-Injector) 1.2.0 or newer**.
 
 **New:** every theme works with the new LG Injector options **Hide app names** (icons centred in the bar), **Hide the preview row** and **Hide the recent apps slot**, and ships a real TV screenshot for each combination, so LG Injector shows exactly how it will look. Glass Dock is wider, so the search and home icons are no longer cut off. Each theme can also be downloaded on its own.
 
