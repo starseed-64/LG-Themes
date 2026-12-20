@@ -58,8 +58,8 @@ export const themes = [
     Rectangle {
         anchors.left: editableArea.left
         anchors.right: editableArea.right
-        anchors.leftMargin: 40
-        anchors.rightMargin: 40
+        anchors.leftMargin: 8
+        anchors.rightMargin: 8
         anchors.top: editableArea.top
         anchors.topMargin: 34
         height: 182

@@ -12,10 +12,10 @@
 <br>
 
 <p align="center">
-  <img src="screenshots/side-rail.jpg" alt="Side Rail theme on an LG OLED C9" width="900">
+  <img src="screenshots/glass-dock-hideAppNames+hideSubmenu+hideRecent.jpg" alt="Glass Dock theme on an LG OLED C9" width="900">
 </p>
 
-<p align="center"><sub>Real screenshot from an LG OLED55C97LA (webOS 4.5) running the Side Rail theme.</sub></p>
+<p align="center"><sub>Real screenshot from an LG OLED55C97LA (webOS 4.5): Glass Dock with app names, preview row and recent apps slot hidden.</sub></p>
 
 <br>
 
@@ -30,13 +30,27 @@
 
 ## The themes
 
+All screenshots are real captures from the TV, with all three options turned on: app names, preview row and recent apps slot hidden.
+
 | | Theme | What it changes |
 | --- | --- | --- |
-| <img src="screenshots/side-rail.jpg" width="280"> | **Side Rail**<br><sub>Layout + colours</sub> | A Netflix-style vertical menu. Your apps move into a slim rail on the left, the focused app grows and shows its name. **Up / Down** move through the rail, **Right** jumps into the preview row, **Down** comes back. |
-| <img src="screenshots/glass-dock.jpg" width="280"> | **Glass Dock**<br><sub>Layout + colours</sub> | A floating, rounded glass dock instead of the slanted bar. Rounded icons with room to breathe, the focused icon grows with its name underneath. |
-| <img src="screenshots/neon-city.jpg" width="280"> | **Neon City**<br><sub>Colours</sub> | Keeps LG's slanted bar, repainted for a cyberpunk night: violet-black tiles, a hot-pink focused tile, and pink and cyan neon lines. |
-| <img src="screenshots/oled-noir.jpg" width="280"> | **OLED Noir**<br><sub>Colours</sub> | True black for OLED panels. Icons float on switched-off pixels, the focused tile lifts as a dark grey card, focus borders are white. |
-| <img src="screenshots/stock.jpg" width="280"> | **LG Stock**<br><sub>Built in</sub> | The original look. Always one click away with **Restore stock Home**. |
+| <img src="screenshots/glass-dock-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **Glass Dock**<br><sub>Layout + colours</sub> | A floating, rounded glass dock instead of the slanted bar. Rounded icons with room to breathe, the focused icon grows with its name underneath. |
+| <img src="screenshots/side-rail-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **Side Rail**<br><sub>Layout + colours</sub> | A Netflix-style vertical menu. Your apps move into a slim rail on the left, the focused app grows and shows its name. **Up / Down** move through the rail. |
+| <img src="screenshots/neon-city-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **Neon City**<br><sub>Colours</sub> | Keeps LG's slanted bar, repainted for a cyberpunk night: violet-black tiles, a hot-pink focused tile, and pink and cyan neon lines. |
+| <img src="screenshots/oled-noir-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **OLED Noir**<br><sub>Colours</sub> | True black for OLED panels. Icons float on switched-off pixels, the focused tile lifts as a dark grey card, focus borders are white. |
+| <img src="screenshots/stock-hideAppNames+hideSubmenu+hideRecent.jpg" width="280"> | **LG Stock**<br><sub>Built in</sub> | The original look. Always one click away with **Restore stock Home**. |
+
+<br>
+
+## Options
+
+Three switches in LG Injector work with every theme, and with the stock Home bar too:
+
+- **Hide app names**: only icons, no titles underneath. The icons move to the middle of the bar.
+- **Hide the preview row**: removes the second menu above the app bar (recent videos, channels).
+- **Hide the recent apps slot**: removes the "recently opened app" tile on the far left, so your apps start right after Search, Home and TV.
+
+LG Injector shows the matching screenshot as you flip the switches, so you see the result before you apply it.
 
 <br>
 
@@ -46,37 +60,12 @@
 
 ## Install a theme, step by step
 
-### 1. Get LG Injector running
-
-Follow the [LG Injector Quick Start](https://github.com/starseed-64/LG-Injector#quick-start). In short:
-
-1. Your TV must be rooted with the **Homebrew Channel** and have **SSH** enabled.
-2. Download LG Injector and double-click **`Start LG Injector.command`** (macOS) or **`Start LG Injector.bat`** (Windows).
-3. Your browser opens **http://127.0.0.1:4747**. Open **TV Connection**, enter your TV's IP address and click **Save & Test Connection**.
-
-You need **LG Injector 1.1.0 or newer**. Older versions do not have the **Themes** button.
-
-### 2. Download the theme pack
-
-Go to [**Releases**](https://github.com/starseed-64/LG-Themes/releases/latest) and download **`LG-Themes-vX.Y.Z.zip`**. Do not unzip it.
-
-### 3. Import it into LG Injector
-
-1. In LG Injector, click **Themes** in the top bar.
-2. Click **Import theme pack (.zip)** and pick the zip you just downloaded.
-3. All themes appear as cards with a preview.
-
-### 4. Apply a theme
-
-1. Click **Apply to TV** on the theme you want.
-2. Wait about 15 to 30 seconds. The Home bar on your TV restarts once and comes back in the new style.
-3. LG Injector shows a screenshot taken straight from the TV, so you can see the result without walking over.
-
-Switching to another theme works the same way: click **Apply to TV** on it.
-
-### 5. Go back to LG's original look
-
-Click **Restore stock Home** in the Themes panel. The theme is removed and the original Home bar comes back.
+1. **Set up LG Injector.** Follow the [LG Injector Quick Start](https://github.com/starseed-64/LG-Injector#quick-start). You need **LG Injector 1.2.0 or newer** for the options and previews.
+2. **Download themes.** Open [**Releases**](https://github.com/starseed-64/LG-Themes/releases/latest) and download **`LG-Themes-vX.Y.Z.zip`** (all themes) or a single theme like **`LG-Theme-glass-dock-vX.Y.Z.zip`**. Do not unzip it.
+3. **Import.** In LG Injector, click **Themes**, then **Import theme pack (.zip)** and pick the file.
+4. **Choose.** Click a theme card and set the options. The preview shows how it will look.
+5. **Apply.** Click **Apply to TV**. The Home bar restarts once (15 to 30 seconds) and LG Injector shows a capture straight from the TV.
+6. **Go back any time.** Click **Restore stock Home**.
 
 <br>
 
@@ -119,9 +108,11 @@ Tested something? Please [open an issue](https://github.com/starseed-64/LG-Theme
 Themes are small JSON files with find-and-replace patches for LG's Home launcher (`/usr/palm/applications/com.webos.app.home/qml`). They are generated from [`src/themes.mjs`](src/themes.mjs) using the building blocks in [`src/recipes.mjs`](src/recipes.mjs).
 
 ```bash
-npm run build                                  # writes dist/LG-Themes-vX.Y.Z.zip
+npm run build                                  # writes dist/LG-Themes-vX.Y.Z.zip and one LG-Theme-<id>-vX.Y.Z.zip per theme
 node scripts/build.mjs --stock path/to/qml     # also checks every patch against a copy of your TV's launcher
 ```
+
+`./scripts/screenshots.sh <ids>` captures the screenshots for every option combo from a running LG Injector; the build adds them to each theme as option previews.
 
 Each patch says how often its anchor must match (`count`). LG Injector checks the same counts on the TV before applying.
 

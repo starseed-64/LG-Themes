@@ -1,6 +1,6 @@
 {
   "name": "lg-themes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Home launcher themes for rooted LG webOS TVs, installed with LG Injector",
   "private": true,
   "type": "module",

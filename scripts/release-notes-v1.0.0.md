@@ -2,12 +2,20 @@
 
 Four Home bar themes for rooted LG webOS TVs, installed with **[LG Injector](https://github.com/starseed-64/LG-Injector) 1.1.0 or newer**.
 
-| Theme | Type |
-| --- | --- |
-| **Side Rail**: Netflix-style vertical menu on the left | Layout + colours |
-| **Glass Dock**: floating rounded glass dock | Layout + colours |
-| **Neon City**: LG's slanted bar in cyberpunk colours | Colours |
-| **OLED Noir**: true black for OLED panels | Colours |
+<table>
+<tr>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/side-rail.jpg" alt="Side Rail"><br><b>Side Rail</b><br><sub>Netflix-style vertical menu on the left · Layout + colours</sub></td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/glass-dock.jpg" alt="Glass Dock"><br><b>Glass Dock</b><br><sub>Floating rounded glass dock · Layout + colours</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/neon-city.jpg" alt="Neon City"><br><b>Neon City</b><br><sub>LG's slanted bar in cyberpunk colours · Colours</sub></td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/oled-noir.jpg" alt="OLED Noir"><br><b>OLED Noir</b><br><sub>True black for OLED panels · Colours</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/starseed-64/LG-Themes/main/screenshots/stock.jpg" alt="LG Stock"><br><b>LG Stock</b><br><sub>The original look, one click away with Restore stock Home</sub></td>
+<td></td>
+</tr>
+</table>
 
 ### Install
 

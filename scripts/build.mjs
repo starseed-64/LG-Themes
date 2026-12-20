@@ -34,7 +34,11 @@ async function verifyAgainstStock(theme) {
 await fs.rm(DIST, { recursive: true, force: true });
 await fs.mkdir(PACK_DIR, { recursive: true });
 
+const OPTIONS = ['hideAppNames', 'hideSubmenu', 'hideRecent'];
+const OPTION_KEYS = [];
+for (let mask = 1; mask < 1 << OPTIONS.length; mask++) OPTION_KEYS.push(OPTIONS.filter((_, i) => mask & (1 << i)).join('+'));
 const zipEntries = [];
+const singleZips = [];
 for (const t of themes) {
   const theme = {
     format: 1,
@@ -48,8 +52,18 @@ for (const t of themes) {
     target: { app: 'com.webos.app.home' },
     testedOn: t.testedOn,
     preview: 'preview.jpg',
+    previews: {},
     patches: t.patches,
   };
+  const optionShots = [];
+  for (const key of OPTION_KEYS) {
+    const src = path.join(ROOT, 'screenshots', `${t.id}-${key}.jpg`);
+    if (await fs.access(src).then(() => true, () => false)) {
+      const name = `preview-${key.replaceAll('+', '-')}.jpg`;
+      theme.previews[key] = name;
+      optionShots.push({ name, data: await fs.readFile(src) });
+    }
+  }
   if (stockDir) {
     const patched = await verifyAgainstStock(theme);
     if (process.argv.includes('--emit-patched')) {
@@ -64,18 +78,26 @@ for (const t of themes) {
   await fs.mkdir(dir, { recursive: true });
   const json = Buffer.from(`${JSON.stringify(theme, null, 2)}\n`);
   await fs.writeFile(path.join(dir, 'theme.json'), json);
-  zipEntries.push({ name: `LG-Themes/${t.id}/theme.json`, data: json });
+  const files = [{ name: 'theme.json', data: json }];
 
   const preview = path.join(ROOT, 'screenshots', `${t.id}.jpg`);
   const hasPreview = await fs.access(preview).then(() => true, () => false);
   if (hasPreview) {
     const data = await fs.readFile(preview);
-    await fs.writeFile(path.join(dir, 'preview.jpg'), data);
-    zipEntries.push({ name: `LG-Themes/${t.id}/preview.jpg`, data });
+    files.push({ name: 'preview.jpg', data });
   }
-  console.log(`${t.id.padEnd(12)} ${theme.patches.length} patches${stockDir ? ', verified against stock' : ''}${hasPreview ? '' : ', no preview yet'}`);
+  files.push(...optionShots);
+  for (const f of files) {
+    if (f.name !== 'theme.json') await fs.writeFile(path.join(dir, f.name), f.data);
+    zipEntries.push({ name: `LG-Themes/${t.id}/${f.name}`, data: f.data });
+  }
+  const single = `LG-Theme-${t.id}-v${VERSION}.zip`;
+  await fs.writeFile(path.join(DIST, single), createZip(files.map((f) => ({ name: `${t.id}/${f.name}`, data: f.data }))));
+  singleZips.push(single);
+  console.log(`${t.id.padEnd(12)} ${theme.patches.length} patches${stockDir ? ', verified against stock' : ''}${hasPreview ? '' : ', no preview yet'}, ${optionShots.length} option previews`);
 }
 
 const zipName = `LG-Themes-v${VERSION}.zip`;
 await fs.writeFile(path.join(DIST, zipName), createZip(zipEntries));
 console.log(`\ndist/${zipName}`);
+for (const z of singleZips) console.log(`dist/${z}`);
