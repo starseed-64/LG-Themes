@@ -13,5 +13,5 @@ gh release create "v$VERSION" "dist/LG-Themes-v$VERSION.zip" \
   --title "LG Themes v$VERSION" \
   --notes-file "scripts/release-notes-v$VERSION.md"
 gh repo edit starseed-64/LG-Themes \
-  --description "Home bar themes for rooted LG webOS TVs (Side Rail, Glass Dock, Neon Grid, Neon City, OLED Noir). Install with LG Injector." \
+  --description "Home bar themes for rooted LG webOS TVs (Side Rail, Glass Dock, Neon City, OLED Noir). Install with LG Injector." \
   --add-topic webos --add-topic lg-tv --add-topic themes --add-topic homebrew-channel

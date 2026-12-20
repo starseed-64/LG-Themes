@@ -34,7 +34,6 @@
 | --- | --- | --- |
 | <img src="screenshots/side-rail.jpg" width="280"> | **Side Rail**<br><sub>Layout + colours</sub> | A Netflix-style vertical menu. Your apps move into a slim rail on the left, the focused app grows and shows its name. **Up / Down** move through the rail, **Right** jumps into the preview row, **Down** comes back. |
 | <img src="screenshots/glass-dock.jpg" width="280"> | **Glass Dock**<br><sub>Layout + colours</sub> | A floating, rounded glass dock instead of the slanted bar. Rounded icons with room to breathe, the focused icon grows with its name underneath. |
-| <img src="screenshots/neon-grid.jpg" width="280"> | **Neon Grid**<br><sub>Layout + colours</sub> | Straight cyberpunk cards with gaps over a violet fade. The focused card gets a neon-pink frame and glow, with a cyan line above the preview row. |
 | <img src="screenshots/neon-city.jpg" width="280"> | **Neon City**<br><sub>Colours</sub> | Keeps LG's slanted bar, repainted for a cyberpunk night: violet-black tiles, a hot-pink focused tile, and pink and cyan neon lines. |
 | <img src="screenshots/oled-noir.jpg" width="280"> | **OLED Noir**<br><sub>Colours</sub> | True black for OLED panels. Icons float on switched-off pixels, the focused tile lifts as a dark grey card, focus borders are white. |
 | <img src="screenshots/stock.jpg" width="280"> | **LG Stock**<br><sub>Built in</sub> | The original look. Always one click away with **Restore stock Home**. |

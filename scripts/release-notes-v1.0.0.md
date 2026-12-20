@@ -1,12 +1,11 @@
 ## LG Themes v1.0.0
 
-Five Home bar themes for rooted LG webOS TVs, installed with **[LG Injector](https://github.com/starseed-64/LG-Injector) 1.1.0 or newer**.
+Four Home bar themes for rooted LG webOS TVs, installed with **[LG Injector](https://github.com/starseed-64/LG-Injector) 1.1.0 or newer**.
 
 | Theme | Type |
 | --- | --- |
 | **Side Rail**: Netflix-style vertical menu on the left | Layout + colours |
 | **Glass Dock**: floating rounded glass dock | Layout + colours |
-| **Neon Grid**: straight cyberpunk cards with neon focus | Layout + colours |
 | **Neon City**: LG's slanted bar in cyberpunk colours | Colours |
 | **OLED Noir**: true black for OLED panels | Colours |
 
